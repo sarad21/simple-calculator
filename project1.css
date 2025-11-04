@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    text-align: center;
+}
+.inside-head{
+    text-align: center;
+    margin-top: 1rem;
+    font-family: sans-serif;
+    text-transform: capitalize;
+}
+.main-container{
+        width: 400px;
+        height: 550px;
+        border: 1px solid black;
+        margin: 10px 200px;
+        background-color: lightgray;
+        border-radius: 8px;
+}
+.output{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px;
+}
+.display{
+    width: 270px;
+    height: 70px;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding-left: 2rem;
+    font-size: large;
+}
+.num-pad{
+    width: 300px;
+    height: 350px;
+    display: flex;
+    margin: auto;
+    border: 1px solid rgb(39, 37, 37);
+    border-radius: 5px;
+}
+.pad1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 20px;
+}
+.btn-1{
+    width: 68px;
+    height: 40px;
+    margin: auto;
+    border-radius: 5px;
+    background-color: white;
+    font-size: large;
+}
